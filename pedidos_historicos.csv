@@ -1,0 +1,31 @@
+id,fecha,pedido,derivado_a
+H01,2025-03-03,Queremos usar el auditorio para una charla sobre emprendimiento,Eventos
+H02,2025-03-04,No aparece mi nota del primer parcial en el sistema,Académica
+H03,2025-03-05,Pagué la inscripción al torneo de ajedrez y no figura en la lista,Tesorería
+H04,2025-03-07,Un canal de televisión quiere grabar la feria de bienvenida,Directiva
+H05,2025-03-10,Necesito cambiar de paralelo porque se cruza con mi trabajo,Académica
+H06,2025-03-11,Una librería ofrece Bs 600 en vales para los ganadores del concurso,Tesorería
+H07,2025-03-12,"Quiero saber cuándo es el examen de recuperación, pero lo que más me preocupa es que en mi grupo me excluyen por ser de provincia",Académica
+H08,2025-03-14,Proponemos un festival de bandas en el patio,Eventos
+H09,2025-03-17,Me cobraron la multa de biblioteca dos veces,Tesorería
+H10,2025-03-18,Una cooperativa quiere firmar un convenio de pasantías con el centro,Directiva
+H11,2025-03-19,Me siento muy ansioso antes de los exámenes y no sé a quién acudir,Bienestar
+H12,2025-03-21,¿Pueden difundir la campaña de donación de sangre?,Eventos
+H13,2025-03-24,El docente de Estadística no publica las notas desde hace un mes,Académica
+H14,2025-03-25,Una empresa de telefonía ofrece Bs 2.500 si usamos su nombre en el torneo,Directiva
+H15,2025-03-26,Quiero la devolución de la entrada al concierto suspendido,Tesorería
+H16,2025-03-28,Un gimnasio ofrece Bs 1.800 en auspicio para la carrera atlética,Tesorería
+H17,2025-03-31,Un ayudante de laboratorio hace comentarios sobre mi cuerpo y me incomoda,Bienestar
+H18,2025-04-01,Queremos reservar la cancha para un torneo interfacultades,Eventos
+H19,2025-04-02,Pido una tutoría de Cálculo para el grupo de primer año,Académica
+H20,2025-04-03,Una radio universitaria pide una entrevista con la directiva,Directiva
+H21,2025-04-04,La factura del refrigerio de la feria salió con otro nombre,Tesorería
+H22,2025-04-07,Quiero proponer un ciclo de conferencias sobre salud mental,Eventos
+H23,2025-04-08,Pagué Bs 30 por el taller de oratoria y lo cancelaron; quiero mi dinero,Eventos
+H24,2025-04-09,Me discriminan en el equipo de fútbol por mi orientación sexual,Bienestar
+H25,2025-04-10,La universidad propone un convenio para usar el coliseo,Directiva
+H26,2025-04-11,Una heladería regala helados por Bs 300 para la kermés,Tesorería
+H27,2025-04-14,No puedo inscribirme a la materia electiva,Académica
+H28,2025-04-15,Queremos organizar una feria de emprendedores en mayo,Eventos
+H29,2025-04-16,"Necesito un certificado de notas, y además estoy pasando un duelo y no logro concentrarme",Bienestar
+H30,2025-04-17,Un periódico pide fotos de la última feria para una nota,Directiva
